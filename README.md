@@ -1,6 +1,7 @@
 # Princess Magic Castle
 
-(images/
+![Dashboard](images/princesscastle.png)
+
 A small animated fairy-tale scene written in Python with Tkinter.
 I made it to practice classes, the Canvas widget and simple animation.It's for my little sister (:      
 
