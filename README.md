@@ -23,7 +23,7 @@ python main.py
 On some Linux systems you need Tkinter first: `sudo apt install python3-tk`
 
 ## Controls
-| Key          | Action 
+| Key           | Action 
 
 | ← →           | Walk |
 | Space         | Fireworks |
