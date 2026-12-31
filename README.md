@@ -1,6 +1,5 @@
 # Princess Magic Castle
 
-![Dashboard](images/princesscastle.png)
 <img src="images/princesscastle.png" width="500">
 
 A small animated fairy-tale scene written in Python with Tkinter.
